@@ -88,7 +88,7 @@ export const HeroSlider = () => {
                         color: '#fdfdf0'
                     }}
                 >
-                    GadgetsHub NC
+                    Turbolucent
                 </h2>
 
                 <div className="flex flex-row md:items-center md:justify-center gap-6 flex-wrap">
